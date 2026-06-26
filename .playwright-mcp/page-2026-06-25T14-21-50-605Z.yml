@@ -1,0 +1,1244 @@
+- generic [ref=e3]:
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - link "Flipkart" [ref=e10] [cursor=pointer]:
+        - /url: /
+        - img "Flipkart" [ref=e11]
+      - link "Explore Plus" [ref=e12] [cursor=pointer]:
+        - /url: /plus
+        - text: Explore Plus
+        - img [ref=e13]
+    - generic [ref=e16]:
+      - textbox "Search for products, brands and more" [ref=e18]: T-shirts
+      - button [ref=e19] [cursor=pointer]:
+        - img [ref=e20]
+    - link "Login" [ref=e28] [cursor=pointer]:
+      - /url: /account/login?ret=/search%3Fq%3DT-shirts
+    - link "Become a Seller" [ref=e30] [cursor=pointer]:
+      - /url: https://seller.flipkart.com/sell-online/?utm_source=fkwebsite&utm_medium=websitedirect
+      - generic [ref=e31]: Become a Seller
+    - generic [ref=e33] [cursor=pointer]:
+      - generic [ref=e36]: More
+      - img [ref=e37]
+    - link "Cart" [ref=e42] [cursor=pointer]:
+      - /url: /viewcart?exploreMode=true&preference=FLIPKART
+      - img [ref=e43]
+      - generic [ref=e45]: Cart
+  - generic [ref=e50]:
+    - generic [ref=e51] [cursor=pointer]:
+      - text: Electronics
+      - img [ref=e52]
+    - generic [ref=e54] [cursor=pointer]:
+      - text: TVs & Appliances
+      - img [ref=e55]
+    - generic [ref=e57] [cursor=pointer]:
+      - text: Men
+      - img [ref=e58]
+    - generic [ref=e60] [cursor=pointer]:
+      - text: Women
+      - img [ref=e61]
+    - generic [ref=e63] [cursor=pointer]:
+      - text: Baby & Kids
+      - img [ref=e64]
+    - generic [ref=e66] [cursor=pointer]:
+      - text: Home & Furniture
+      - img [ref=e67]
+    - generic [ref=e69] [cursor=pointer]:
+      - text: Sports, Books & More
+      - img [ref=e70]
+    - link "Flights" [ref=e72] [cursor=pointer]:
+      - /url: /travel/flights?otracker=nmenu_Flights
+    - link "Offer Zone" [ref=e73] [cursor=pointer]:
+      - /url: /offers-list/top-deals?screen=dynamic&pk=themeViews%3DDT-OMU-A2%3ADT-OMU~widgetType%3DdealCard~contentType%3Dneo&otracker=nmenu_offer-zone
+  - generic [ref=e74]:
+    - generic [ref=e75]:
+      - generic [ref=e76]:
+        - link "spoyl spoyl Polo Tees, Shirts & more From ₹249+ Extra 15% Off" [ref=e78] [cursor=pointer]:
+          - /url: /mens-tshirts/pr?sid=clo%2Cash%2Cank%2Cedy&p%5B%5D=facets.neck_type%255B%255D%3DPolo%2BNeck&p%5B%5D=facets.trend_markers%3D1&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIlBvbG8gVGVlcywgU2hpcnRzICYgbW9yZSJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX0sInNlYXJjaFF1ZXJ5SW5Ccm93c2UiOnsic2luZ2xlVmFsdWVBdHRyaWJ1dGUiOnsia2V5Ijoic2VhcmNoUXVlcnlJbkJyb3dzZSIsImluZmVyZW5jZVR5cGUiOiJRVUVSWV9GQUNFVCIsInZhbHVlIjoidHNoaXJ0cyIsInZhbHVlVHlwZSI6IlNJTkdMRV9WQUxVRUQifX19fX0%3D&otracker=sp_browse_announcement_search.flipkart.com
+          - generic [ref=e80]:
+            - img "spoyl" [ref=e81]
+            - img "spoyl" [ref=e82]
+          - generic [ref=e83]:
+            - generic [ref=e84]: Polo Tees, Shirts & more
+            - generic [ref=e85]: From ₹249+ Extra 15% Off
+        - generic [ref=e88]:
+          - generic [ref=e91]: Filters
+          - generic [ref=e93]:
+            - generic [ref=e94]: CATEGORIES
+            - generic [ref=e96]:
+              - img [ref=e98] [cursor=pointer]
+              - link "Clothing and Accessories" [ref=e100] [cursor=pointer]:
+                - /url: /clothing-and-accessories/pr?sid=clo&q=T-shirts&otracker=categorytree
+            - generic [ref=e102]:
+              - img [ref=e104] [cursor=pointer]
+              - link "Topwear" [ref=e106] [cursor=pointer]:
+                - /url: /clothing-and-accessories/topwear/pr?sid=clo,ash&q=T-shirts&otracker=categorytree
+            - generic [ref=e107]:
+              - generic [ref=e108]:
+                - img [ref=e110] [cursor=pointer]
+                - link "T-shirts" [ref=e112] [cursor=pointer]:
+                  - /url: /clothing-and-accessories/topwear/tshirts/pr?sid=clo,ash,ank&q=T-shirts&otracker=categorytree
+              - generic [ref=e113]:
+                - link "Kids' T-shirts" [ref=e114] [cursor=pointer]:
+                  - /url: /clothing-and-accessories/topwear/tshirts/kids-tshirts/pr?sid=clo,ash,ank,pgi&q=T-shirts&otracker=categorytree
+                - link "Couple T-shirts" [ref=e115] [cursor=pointer]:
+                  - /url: /clothing-and-accessories/topwear/tshirts/couple-tshirts/pr?sid=clo,ash,ank,jqi&q=T-shirts&otracker=categorytree
+                - link "Women's T-shirts" [ref=e116] [cursor=pointer]:
+                  - /url: /clothing-and-accessories/topwear/tshirts/womens-tshirts/pr?sid=clo,ash,ank,loi&q=T-shirts&otracker=categorytree
+                - link "Men's T-shirts" [ref=e117] [cursor=pointer]:
+                  - /url: /clothing-and-accessories/topwear/tshirts/mens-tshirts/pr?sid=clo,ash,ank,edy&q=T-shirts&otracker=categorytree
+          - generic [ref=e118]:
+            - generic [ref=e120]: Price
+            - generic [ref=e137]:
+              - generic [ref=e138]: .
+              - generic [ref=e139]: .
+              - generic [ref=e140]: .
+              - generic [ref=e141]: .
+              - generic [ref=e142]: .
+              - generic [ref=e143]: .
+              - generic: .
+            - generic [ref=e144]:
+              - combobox [ref=e146]:
+                - option "Min" [selected]
+                - option "₹250"
+                - option "₹300"
+                - option "₹500"
+                - option "₹700"
+                - option "₹1000"
+              - generic [ref=e147]: to
+              - combobox [ref=e149]:
+                - option "₹250"
+                - option "₹300"
+                - option "₹500"
+                - option "₹700"
+                - option "₹1000"
+                - option "₹1000+" [selected]
+          - generic [ref=e151] [cursor=pointer]:
+            - generic [ref=e152]: Brand
+            - img [ref=e153]
+          - generic [ref=e156] [cursor=pointer]:
+            - generic [ref=e157]: Gender
+            - img [ref=e158]
+          - generic [ref=e161] [cursor=pointer]:
+            - generic [ref=e162]: Discount
+            - img [ref=e163]
+          - generic [ref=e166] [cursor=pointer]:
+            - generic [ref=e167]: Size
+            - img [ref=e168]
+          - generic [ref=e171] [cursor=pointer]:
+            - generic [ref=e172]: fabric
+            - img [ref=e173]
+          - generic [ref=e176] [cursor=pointer]:
+            - generic [ref=e177]: Pattern
+            - img [ref=e178]
+          - generic [ref=e181] [cursor=pointer]:
+            - generic [ref=e182]: Occasion
+            - img [ref=e183]
+          - generic [ref=e186] [cursor=pointer]:
+            - generic [ref=e187]: Color
+            - img [ref=e188]
+          - generic [ref=e190]:
+            - generic [ref=e191] [cursor=pointer]:
+              - generic [ref=e192]: Customer Ratings
+              - img [ref=e193]
+            - generic [ref=e196]:
+              - generic "4★ & above" [ref=e197] [cursor=pointer]:
+                - generic [ref=e201]: 4★ & above
+              - generic "3★ & above" [ref=e202] [cursor=pointer]:
+                - generic [ref=e206]: 3★ & above
+          - generic [ref=e207]:
+            - img [ref=e212] [cursor=pointer]
+            - generic [ref=e214] [cursor=pointer]: "?"
+          - generic [ref=e216] [cursor=pointer]:
+            - generic [ref=e217]: Sleeve Type
+            - img [ref=e218]
+          - generic [ref=e221] [cursor=pointer]:
+            - generic [ref=e222]: Fit
+            - img [ref=e223]
+          - generic [ref=e226] [cursor=pointer]:
+            - generic [ref=e227]: New Arrivals
+            - img [ref=e228]
+          - generic [ref=e231] [cursor=pointer]:
+            - generic [ref=e232]: Type
+            - img [ref=e233]
+          - generic [ref=e235]:
+            - generic [ref=e236] [cursor=pointer]:
+              - generic [ref=e237]: Offers
+              - img [ref=e238]
+            - generic [ref=e241]:
+              - generic "Buy More, Save More" [ref=e242] [cursor=pointer]:
+                - generic [ref=e246]: Buy More, Save More
+              - generic "Special Price" [ref=e247] [cursor=pointer]:
+                - generic [ref=e251]: Special Price
+          - generic [ref=e253] [cursor=pointer]:
+            - generic [ref=e254]: Availability
+            - img [ref=e255]
+      - generic [ref=e257]:
+        - generic [ref=e260]:
+          - generic [ref=e261]:
+            - generic [ref=e262]:
+              - link "Home" [ref=e263] [cursor=pointer]:
+                - /url: /
+              - img [ref=e264]
+            - generic [ref=e266]:
+              - link "Clothing and Accessories" [ref=e267] [cursor=pointer]:
+                - /url: /clothing-and-accessories/pr?sid=clo&marketplace=FLIPKART
+              - img [ref=e268]
+            - generic [ref=e270]:
+              - link "Topwear" [ref=e271] [cursor=pointer]:
+                - /url: /clothing-and-accessories/topwear/pr?sid=clo,ash&marketplace=FLIPKART
+              - img [ref=e272]
+            - link "T-shirts" [ref=e275] [cursor=pointer]:
+              - /url: /clothing-and-accessories/topwear/tshirts/pr?sid=clo,ash,ank&marketplace=FLIPKART
+          - generic [ref=e276]: Showing 1 – 40 of 22,154 results for "tshirts"
+          - generic [ref=e277]:
+            - text: Show results for
+            - link "T-shirts" [ref=e278] [cursor=pointer]:
+              - /url: /search?q=T-shirts&augment=false
+            - text: instead
+          - generic [ref=e279]:
+            - generic [ref=e280]: Sort By
+            - generic [ref=e281]: Relevance
+            - generic [ref=e282] [cursor=pointer]: Popularity
+            - generic [ref=e283] [cursor=pointer]: Price -- Low to High
+            - generic [ref=e284] [cursor=pointer]: Price -- High to Low
+            - generic [ref=e285] [cursor=pointer]: Newest First
+        - generic [ref=e287]:
+          - generic [ref=e289]:
+            - link [ref=e290] [cursor=pointer]:
+              - /url: /tripr-solid-men-round-neck-multicolor-t-shirt/p/itm5d7dfb35a85e8?pid=TSHH7USMY94FAVWH&lid=LSTTSHH7USMY94FAVWHRIB7GW&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_1&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26hVsijKRq1XttQlQItgGD4f8QW8oShtIjCqX7JTIRKAfi2RM3eQ1XwhwAGRamImi72TRy7p8A1t3kKKVKzmTcOY&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e297]
+            - generic [ref=e299]:
+              - img [ref=e301]
+              - generic [ref=e304]: TRIPR
+              - link "Pack of 4 Men Solid Round Neck Cotton Blend Multicolor ..." [ref=e305] [cursor=pointer]:
+                - /url: /tripr-solid-men-round-neck-multicolor-t-shirt/p/itm5d7dfb35a85e8?pid=TSHH7USMY94FAVWH&lid=LSTTSHH7USMY94FAVWHRIB7GW&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_1&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26hVsijKRq1XttQlQItgGD4f8QW8oShtIjCqX7JTIRKAfi2RM3eQ1XwhwAGRamImi72TRy7p8A1t3kKKVKzmTcOY&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e307]
+              - link "₹437 ₹1,999 78% off" [ref=e308] [cursor=pointer]:
+                - /url: /tripr-solid-men-round-neck-multicolor-t-shirt/p/itm5d7dfb35a85e8?pid=TSHH7USMY94FAVWH&lid=LSTTSHH7USMY94FAVWHRIB7GW&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_1&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26hVsijKRq1XttQlQItgGD4f8QW8oShtIjCqX7JTIRKAfi2RM3eQ1XwhwAGRamImi72TRy7p8A1t3kKKVKzmTcOY&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e309]:
+                  - generic [ref=e310]: ₹437
+                  - generic [ref=e311]: ₹1,999
+                  - generic [ref=e312]: 78% off
+          - generic [ref=e314]:
+            - link [ref=e315] [cursor=pointer]:
+              - /url: /force-printed-men-round-neck-white-dark-green-t-shirt/p/itmf1bb70265773a?pid=TSHHMB4KFGG9AYJG&lid=LSTTSHHMB4KFGG9AYJGA41M3H&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_2&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26hNuItVJlr6FEkNKzChHL9wnRQ2cNQkcKDpOC9-t2cufnp7BY-RjgGMKzTuM9m2ivIUHxWX9QM8X8D3Lqqb84-e&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e322]
+            - generic [ref=e324]:
+              - img [ref=e326]
+              - generic [ref=e329]: Force
+              - link "Men Printed Round Neck Cotton Blend White, Dark Green T..." [ref=e330] [cursor=pointer]:
+                - /url: /force-printed-men-round-neck-white-dark-green-t-shirt/p/itmf1bb70265773a?pid=TSHHMB4KFGG9AYJG&lid=LSTTSHHMB4KFGG9AYJGA41M3H&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_2&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26hNuItVJlr6FEkNKzChHL9wnRQ2cNQkcKDpOC9-t2cufnp7BY-RjgGMKzTuM9m2ivIUHxWX9QM8X8D3Lqqb84-e&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e332]
+              - link "₹304 ₹1,999 84% off" [ref=e333] [cursor=pointer]:
+                - /url: /force-printed-men-round-neck-white-dark-green-t-shirt/p/itmf1bb70265773a?pid=TSHHMB4KFGG9AYJG&lid=LSTTSHHMB4KFGG9AYJGA41M3H&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_2&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26hNuItVJlr6FEkNKzChHL9wnRQ2cNQkcKDpOC9-t2cufnp7BY-RjgGMKzTuM9m2ivIUHxWX9QM8X8D3Lqqb84-e&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e334]:
+                  - generic [ref=e335]: ₹304
+                  - generic [ref=e336]: ₹1,999
+                  - generic [ref=e337]: 84% off
+              - generic [ref=e340]: Hot Deal
+          - generic [ref=e342]:
+            - link [ref=e343] [cursor=pointer]:
+              - /url: /triptee-solid-men-round-neck-maroon-t-shirt/p/itmb7af75bc4d051?pid=TSHHEKFJSHRAFVTX&lid=LSTTSHHEKFJSHRAFVTXD4JMBB&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_3&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHEKFJSHRAFVTX.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e350]
+            - generic [ref=e352]:
+              - generic [ref=e353]: Triptee
+              - link "Men Solid Round Neck Cotton Blend Maroon T-Shirt" [ref=e354] [cursor=pointer]:
+                - /url: /triptee-solid-men-round-neck-maroon-t-shirt/p/itmb7af75bc4d051?pid=TSHHEKFJSHRAFVTX&lid=LSTTSHHEKFJSHRAFVTXD4JMBB&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_3&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHEKFJSHRAFVTX.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e356]
+              - link "₹270 ₹1,499 81% off" [ref=e357] [cursor=pointer]:
+                - /url: /triptee-solid-men-round-neck-maroon-t-shirt/p/itmb7af75bc4d051?pid=TSHHEKFJSHRAFVTX&lid=LSTTSHHEKFJSHRAFVTXD4JMBB&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_3&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHEKFJSHRAFVTX.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e358]:
+                  - generic [ref=e359]: ₹270
+                  - generic [ref=e360]: ₹1,499
+                  - generic [ref=e361]: 81% off
+              - generic [ref=e364]: Hot Deal
+          - generic [ref=e366]:
+            - link "Bestseller" [ref=e367] [cursor=pointer]:
+              - /url: /tigersnake-printed-men-round-neck-white-t-shirt/p/itm1bd7d9c4627f1?pid=TSHHF2JYCFJHEXHT&lid=LSTTSHHF2JYCFJHEXHTYBLFKN&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&spotlightTagId=default_BestsellerId_clo%2Fash%2Fank&srno=s_1_4&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHF2JYCFJHEXHT.SEARCH&ppt=sp&ppn=sp&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - generic [ref=e372]: Bestseller
+              - img [ref=e375]
+            - generic [ref=e377]:
+              - generic [ref=e378]: TIGERSNAKE
+              - link "Pack of 2 Men Printed Round Neck Polycotton White T-Shi..." [ref=e379] [cursor=pointer]:
+                - /url: /tigersnake-printed-men-round-neck-white-t-shirt/p/itm1bd7d9c4627f1?pid=TSHHF2JYCFJHEXHT&lid=LSTTSHHF2JYCFJHEXHTYBLFKN&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&spotlightTagId=default_BestsellerId_clo%2Fash%2Fank&srno=s_1_4&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHF2JYCFJHEXHT.SEARCH&ppt=sp&ppn=sp&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e381]
+              - link "₹93 ₹799 88% off" [ref=e382] [cursor=pointer]:
+                - /url: /tigersnake-printed-men-round-neck-white-t-shirt/p/itm1bd7d9c4627f1?pid=TSHHF2JYCFJHEXHT&lid=LSTTSHHF2JYCFJHEXHTYBLFKN&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&spotlightTagId=default_BestsellerId_clo%2Fash%2Fank&srno=s_1_4&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHF2JYCFJHEXHT.SEARCH&ppt=sp&ppn=sp&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e383]:
+                  - generic [ref=e384]: ₹93
+                  - generic [ref=e385]: ₹799
+                  - generic [ref=e386]: 88% off
+              - generic [ref=e389]: Hot Deal
+        - generic [ref=e391]:
+          - generic [ref=e393]:
+            - link [ref=e394] [cursor=pointer]:
+              - /url: /tripr-solid-men-round-neck-multicolor-t-shirt/p/itmbdcd52a2172b8?pid=TSHH7USMSJHNXAWQ&lid=LSTTSHH7USMSJHNXAWQVAAK7N&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_5&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26gsCTW7VV7xImCo6qGDJpXueFCyIjspg-h-3EaYUJPtM4ab-YGt7nbq046LDNrENm9Jc-uAxHOZGAhS6ZwEraQ5&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e401]
+            - generic [ref=e403]:
+              - img [ref=e405]
+              - generic [ref=e408]: TRIPR
+              - link "Pack of 4 Men Solid Round Neck Cotton Blend Multicolor ..." [ref=e409] [cursor=pointer]:
+                - /url: /tripr-solid-men-round-neck-multicolor-t-shirt/p/itmbdcd52a2172b8?pid=TSHH7USMSJHNXAWQ&lid=LSTTSHH7USMSJHNXAWQVAAK7N&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_5&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26gsCTW7VV7xImCo6qGDJpXueFCyIjspg-h-3EaYUJPtM4ab-YGt7nbq046LDNrENm9Jc-uAxHOZGAhS6ZwEraQ5&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e411]
+              - link "₹437 ₹1,999 78% off" [ref=e412] [cursor=pointer]:
+                - /url: /tripr-solid-men-round-neck-multicolor-t-shirt/p/itmbdcd52a2172b8?pid=TSHH7USMSJHNXAWQ&lid=LSTTSHH7USMSJHNXAWQVAAK7N&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_5&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26gsCTW7VV7xImCo6qGDJpXueFCyIjspg-h-3EaYUJPtM4ab-YGt7nbq046LDNrENm9Jc-uAxHOZGAhS6ZwEraQ5&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e413]:
+                  - generic [ref=e414]: ₹437
+                  - generic [ref=e415]: ₹1,999
+                  - generic [ref=e416]: 78% off
+          - generic [ref=e418]:
+            - link [ref=e419] [cursor=pointer]:
+              - /url: /leotude-printed-men-round-neck-brown-t-shirt/p/itmcd104596affba?pid=TSHHEGS4TBCZWJE7&lid=LSTTSHHEGS4TBCZWJE7WOBZON&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_6&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26jGgxC3hSPabUCqhEuR737g87RZ-ux8P78bFJ91Ntws6FHIlx6tpbSj3nlnQ1FZpQvzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e426]
+            - generic [ref=e428]:
+              - img [ref=e430]
+              - generic [ref=e433]: Leotude
+              - link "Men Printed Round Neck Cotton Blend Brown T-Shirt" [ref=e434] [cursor=pointer]:
+                - /url: /leotude-printed-men-round-neck-brown-t-shirt/p/itmcd104596affba?pid=TSHHEGS4TBCZWJE7&lid=LSTTSHHEGS4TBCZWJE7WOBZON&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_6&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26jGgxC3hSPabUCqhEuR737g87RZ-ux8P78bFJ91Ntws6FHIlx6tpbSj3nlnQ1FZpQvzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e436]
+              - link "₹268 ₹1,099 75% off" [ref=e437] [cursor=pointer]:
+                - /url: /leotude-printed-men-round-neck-brown-t-shirt/p/itmcd104596affba?pid=TSHHEGS4TBCZWJE7&lid=LSTTSHHEGS4TBCZWJE7WOBZON&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_6&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26jGgxC3hSPabUCqhEuR737g87RZ-ux8P78bFJ91Ntws6FHIlx6tpbSj3nlnQ1FZpQvzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e438]:
+                  - generic [ref=e439]: ₹268
+                  - generic [ref=e440]: ₹1,099
+                  - generic [ref=e441]: 75% off
+          - generic [ref=e443]:
+            - link [ref=e444] [cursor=pointer]:
+              - /url: /try-typography-men-polo-neck-brown-white-t-shirt/p/itmeb065fd3c31be?pid=TSHHDUGVUYKP7JD7&lid=LSTTSHHDUGVUYKP7JD7EZHOP9&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_7&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHDUGVUYKP7JD7.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e451]
+            - generic [ref=e453]:
+              - generic [ref=e454]: Try This
+              - link "Men Typography Polo Neck Cotton Blend Brown, White T-Sh..." [ref=e455] [cursor=pointer]:
+                - /url: /try-typography-men-polo-neck-brown-white-t-shirt/p/itmeb065fd3c31be?pid=TSHHDUGVUYKP7JD7&lid=LSTTSHHDUGVUYKP7JD7EZHOP9&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_7&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHDUGVUYKP7JD7.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e457]
+              - link "₹270 ₹999 72% off" [ref=e458] [cursor=pointer]:
+                - /url: /try-typography-men-polo-neck-brown-white-t-shirt/p/itmeb065fd3c31be?pid=TSHHDUGVUYKP7JD7&lid=LSTTSHHDUGVUYKP7JD7EZHOP9&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_7&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHDUGVUYKP7JD7.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e459]:
+                  - generic [ref=e460]: ₹270
+                  - generic [ref=e461]: ₹999
+                  - generic [ref=e462]: 72% off
+              - generic [ref=e465]: Hot Deal
+          - generic [ref=e467]:
+            - link [ref=e468] [cursor=pointer]:
+              - /url: /vebnor-self-design-men-polo-neck-light-green-t-shirt/p/itm83671e2bbcec7?pid=TSHHCBZH82YXQ9AW&lid=LSTTSHHCBZH82YXQ9AWU4CCTE&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_8&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHCBZH82YXQ9AW.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e475]
+            - generic [ref=e477]:
+              - generic [ref=e478]: VeBNoR
+              - link "Men Self Design Polo Neck Polyester Light Green T-Shirt" [ref=e479] [cursor=pointer]:
+                - /url: /vebnor-self-design-men-polo-neck-light-green-t-shirt/p/itm83671e2bbcec7?pid=TSHHCBZH82YXQ9AW&lid=LSTTSHHCBZH82YXQ9AWU4CCTE&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_8&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHCBZH82YXQ9AW.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e481]
+              - link "₹262 ₹999 73% off" [ref=e482] [cursor=pointer]:
+                - /url: /vebnor-self-design-men-polo-neck-light-green-t-shirt/p/itm83671e2bbcec7?pid=TSHHCBZH82YXQ9AW&lid=LSTTSHHCBZH82YXQ9AWU4CCTE&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_8&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHCBZH82YXQ9AW.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e483]:
+                  - generic [ref=e484]: ₹262
+                  - generic [ref=e485]: ₹999
+                  - generic [ref=e486]: 73% off
+              - generic [ref=e489]: Only few left
+        - generic [ref=e491]:
+          - generic [ref=e493]:
+            - link [ref=e494] [cursor=pointer]:
+              - /url: /vebnor-self-design-men-polo-neck-green-t-shirt/p/itmb9f267bd3a0c2?pid=TSHHG3GAGU5Y85T5&lid=LSTTSHHG3GAGU5Y85T5W5JDXH&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_9&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHG3GAGU5Y85T5.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e501]
+            - generic [ref=e503]:
+              - generic [ref=e504]: VeBNoR
+              - link "Men Self Design Polo Neck Polyester Green T-Shirt" [ref=e505] [cursor=pointer]:
+                - /url: /vebnor-self-design-men-polo-neck-green-t-shirt/p/itmb9f267bd3a0c2?pid=TSHHG3GAGU5Y85T5&lid=LSTTSHHG3GAGU5Y85T5W5JDXH&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_9&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHG3GAGU5Y85T5.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e507]
+              - link "₹257 ₹999 74% off" [ref=e508] [cursor=pointer]:
+                - /url: /vebnor-self-design-men-polo-neck-green-t-shirt/p/itmb9f267bd3a0c2?pid=TSHHG3GAGU5Y85T5&lid=LSTTSHHG3GAGU5Y85T5W5JDXH&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_9&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHG3GAGU5Y85T5.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e509]:
+                  - generic [ref=e510]: ₹257
+                  - generic [ref=e511]: ₹999
+                  - generic [ref=e512]: 74% off
+              - generic [ref=e515]: Hot Deal
+          - generic [ref=e517]:
+            - link [ref=e518] [cursor=pointer]:
+              - /url: /kryonix-solid-graphic-print-men-polo-neck-black-t-shirt/p/itmc1084844cacae?pid=TSHHHVNNUAU7RCUS&lid=LSTTSHHHVNNUAU7RCUSEMA4CN&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_10&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHHVNNUAU7RCUS.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e525]
+            - generic [ref=e527]:
+              - generic [ref=e528]: KRYONIX
+              - link "Men Solid, Graphic Print Polo Neck Polycotton Black T-S..." [ref=e529] [cursor=pointer]:
+                - /url: /kryonix-solid-graphic-print-men-polo-neck-black-t-shirt/p/itmc1084844cacae?pid=TSHHHVNNUAU7RCUS&lid=LSTTSHHHVNNUAU7RCUSEMA4CN&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_10&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHHVNNUAU7RCUS.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - link "₹295 ₹1,299 77% off" [ref=e530] [cursor=pointer]:
+                - /url: /kryonix-solid-graphic-print-men-polo-neck-black-t-shirt/p/itmc1084844cacae?pid=TSHHHVNNUAU7RCUS&lid=LSTTSHHHVNNUAU7RCUSEMA4CN&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_10&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHHVNNUAU7RCUS.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e531]:
+                  - generic [ref=e532]: ₹295
+                  - generic [ref=e533]: ₹1,299
+                  - generic [ref=e534]: 77% off
+              - generic [ref=e537]: Only few left
+          - generic [ref=e539]:
+            - link [ref=e540] [cursor=pointer]:
+              - /url: /ausk-printed-men-round-neck-dark-green-t-shirt/p/itm6d1873edd1fc9?pid=TSHHDVSFPRNEF6UG&lid=LSTTSHHDVSFPRNEF6UGT9YR4R&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_11&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26jdbODbqWHmN5A5KSsY-JgFoRSwnh3Un3wgBOSutiAKfOWoHgLsRiZGQrvb3-o3vA_zM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e547]
+            - generic [ref=e549]:
+              - img [ref=e551]
+              - generic [ref=e554]: AUSK
+              - link "Men Printed Round Neck Cotton Blend Dark Green T-Shirt" [ref=e555] [cursor=pointer]:
+                - /url: /ausk-printed-men-round-neck-dark-green-t-shirt/p/itm6d1873edd1fc9?pid=TSHHDVSFPRNEF6UG&lid=LSTTSHHDVSFPRNEF6UGT9YR4R&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_11&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26jdbODbqWHmN5A5KSsY-JgFoRSwnh3Un3wgBOSutiAKfOWoHgLsRiZGQrvb3-o3vA_zM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - link "₹298 ₹1,499 80% off" [ref=e556] [cursor=pointer]:
+                - /url: /ausk-printed-men-round-neck-dark-green-t-shirt/p/itm6d1873edd1fc9?pid=TSHHDVSFPRNEF6UG&lid=LSTTSHHDVSFPRNEF6UGT9YR4R&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_11&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26jdbODbqWHmN5A5KSsY-JgFoRSwnh3Un3wgBOSutiAKfOWoHgLsRiZGQrvb3-o3vA_zM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e557]:
+                  - generic [ref=e558]: ₹298
+                  - generic [ref=e559]: ₹1,499
+                  - generic [ref=e560]: 80% off
+          - generic [ref=e562]:
+            - link [ref=e563] [cursor=pointer]:
+              - /url: /kajaru-self-design-men-zip-neck-black-grey-t-shirt/p/itmc2955c9c52a2c?pid=TSHHEN8K7QWMDCZW&lid=LSTTSHHEN8K7QWMDCZWIFRVAP&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_12&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26hVWu7O9mhCyOdoqIelSFhG2u_6xsdEKNzYaiGNJ_h-31lbyR5gxBZ6YGoT5AL3-f3zM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e570]
+            - generic [ref=e572]:
+              - img [ref=e574]
+              - generic [ref=e577]: KAJARU
+              - link "Pack of 2 Men Self Design Zip Neck Polyester Black, Gre..." [ref=e578] [cursor=pointer]:
+                - /url: /kajaru-self-design-men-zip-neck-black-grey-t-shirt/p/itmc2955c9c52a2c?pid=TSHHEN8K7QWMDCZW&lid=LSTTSHHEN8K7QWMDCZWIFRVAP&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_12&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26hVWu7O9mhCyOdoqIelSFhG2u_6xsdEKNzYaiGNJ_h-31lbyR5gxBZ6YGoT5AL3-f3zM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e580]
+              - link "₹433 ₹1,299 66% off" [ref=e581] [cursor=pointer]:
+                - /url: /kajaru-self-design-men-zip-neck-black-grey-t-shirt/p/itmc2955c9c52a2c?pid=TSHHEN8K7QWMDCZW&lid=LSTTSHHEN8K7QWMDCZWIFRVAP&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_12&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26hVWu7O9mhCyOdoqIelSFhG2u_6xsdEKNzYaiGNJ_h-31lbyR5gxBZ6YGoT5AL3-f3zM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e582]:
+                  - generic [ref=e583]: ₹433
+                  - generic [ref=e584]: ₹1,299
+                  - generic [ref=e585]: 66% off
+        - generic [ref=e587]:
+          - generic [ref=e589]:
+            - link [ref=e590] [cursor=pointer]:
+              - /url: /vebnor-solid-men-polo-neck-light-green-t-shirt/p/itm6c424fc2ea12a?pid=TSHGRS65NWEWFUBX&lid=LSTTSHGRS65NWEWFUBX53EVLV&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_13&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHGRS65NWEWFUBX.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e597]
+            - generic [ref=e599]:
+              - generic [ref=e600]: VeBNoR
+              - link "Men Solid Polo Neck Polyester Light Green T-Shirt" [ref=e601] [cursor=pointer]:
+                - /url: /vebnor-solid-men-polo-neck-light-green-t-shirt/p/itm6c424fc2ea12a?pid=TSHGRS65NWEWFUBX&lid=LSTTSHGRS65NWEWFUBX53EVLV&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_13&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHGRS65NWEWFUBX.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e603]
+              - link "₹250 ₹999 74% off" [ref=e604] [cursor=pointer]:
+                - /url: /vebnor-solid-men-polo-neck-light-green-t-shirt/p/itm6c424fc2ea12a?pid=TSHGRS65NWEWFUBX&lid=LSTTSHGRS65NWEWFUBX53EVLV&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_13&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHGRS65NWEWFUBX.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e605]:
+                  - generic [ref=e606]: ₹250
+                  - generic [ref=e607]: ₹999
+                  - generic [ref=e608]: 74% off
+              - generic [ref=e611]: Hot Deal
+          - generic [ref=e613]:
+            - link [ref=e614] [cursor=pointer]:
+              - /url: /kryonix-solid-printed-men-polo-neck-black-t-shirt/p/itm317008784c811?pid=TSHHHVNNZ7MYCYHP&lid=LSTTSHHHVNNZ7MYCYHPKBU5TO&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_14&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHHVNNZ7MYCYHP.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e621]
+            - generic [ref=e623]:
+              - generic [ref=e624]: KRYONIX
+              - link "Men Solid, Printed Polo Neck Polycotton Black T-Shirt" [ref=e625] [cursor=pointer]:
+                - /url: /kryonix-solid-printed-men-polo-neck-black-t-shirt/p/itm317008784c811?pid=TSHHHVNNZ7MYCYHP&lid=LSTTSHHHVNNZ7MYCYHPKBU5TO&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_14&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHHVNNZ7MYCYHP.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - link "₹295 ₹1,299 77% off" [ref=e626] [cursor=pointer]:
+                - /url: /kryonix-solid-printed-men-polo-neck-black-t-shirt/p/itm317008784c811?pid=TSHHHVNNZ7MYCYHP&lid=LSTTSHHHVNNZ7MYCYHPKBU5TO&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_14&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHHVNNZ7MYCYHP.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e627]:
+                  - generic [ref=e628]: ₹295
+                  - generic [ref=e629]: ₹1,299
+                  - generic [ref=e630]: 77% off
+              - generic [ref=e633]: Only few left
+          - generic [ref=e635]:
+            - link [ref=e636] [cursor=pointer]:
+              - /url: /dyrectdeals-colorblock-men-polo-neck-green-t-shirt/p/itm4cd804c879d03?pid=TSHGMG9YPNRU9N2C&lid=LSTTSHGMG9YPNRU9N2C9QA5WS&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_15&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHGMG9YPNRU9N2C.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e643]
+            - generic [ref=e645]:
+              - generic [ref=e646]: DyrectDeals
+              - link "Men Colorblock Polo Neck Polycotton Green T-Shirt" [ref=e647] [cursor=pointer]:
+                - /url: /dyrectdeals-colorblock-men-polo-neck-green-t-shirt/p/itm4cd804c879d03?pid=TSHGMG9YPNRU9N2C&lid=LSTTSHGMG9YPNRU9N2C9QA5WS&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_15&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHGMG9YPNRU9N2C.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e649]
+              - link "₹265 ₹1,299 79% off" [ref=e650] [cursor=pointer]:
+                - /url: /dyrectdeals-colorblock-men-polo-neck-green-t-shirt/p/itm4cd804c879d03?pid=TSHGMG9YPNRU9N2C&lid=LSTTSHGMG9YPNRU9N2C9QA5WS&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_15&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHGMG9YPNRU9N2C.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e651]:
+                  - generic [ref=e652]: ₹265
+                  - generic [ref=e653]: ₹1,299
+                  - generic [ref=e654]: 79% off
+              - generic [ref=e657]: Hot Deal
+          - generic [ref=e659]:
+            - link [ref=e660] [cursor=pointer]:
+              - /url: /vebnor-solid-men-polo-neck-purple-t-shirt/p/itm4db4da97863b9?pid=TSHHDY8PGHFW8HXH&lid=LSTTSHHDY8PGHFW8HXHZB9AMA&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_16&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHDY8PGHFW8HXH.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e667]
+            - generic [ref=e669]:
+              - generic [ref=e670]: VeBNoR
+              - link "Men Solid Polo Neck Polyester Purple T-Shirt" [ref=e671] [cursor=pointer]:
+                - /url: /vebnor-solid-men-polo-neck-purple-t-shirt/p/itm4db4da97863b9?pid=TSHHDY8PGHFW8HXH&lid=LSTTSHHDY8PGHFW8HXHZB9AMA&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_16&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHDY8PGHFW8HXH.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e673]
+              - link "₹250 ₹999 74% off" [ref=e674] [cursor=pointer]:
+                - /url: /vebnor-solid-men-polo-neck-purple-t-shirt/p/itm4db4da97863b9?pid=TSHHDY8PGHFW8HXH&lid=LSTTSHHDY8PGHFW8HXHZB9AMA&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_16&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHDY8PGHFW8HXH.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e675]:
+                  - generic [ref=e676]: ₹250
+                  - generic [ref=e677]: ₹999
+                  - generic [ref=e678]: 74% off
+              - generic [ref=e681]: Hot Deal
+        - generic [ref=e683]:
+          - generic [ref=e685]:
+            - link [ref=e686] [cursor=pointer]:
+              - /url: /tripr-solid-men-round-neck-multicolor-t-shirt/p/itmb61333e7f6e9c?pid=TSHHGFG2NHTRU2HZ&lid=LSTTSHHGFG2NHTRU2HZHU4HAN&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_17&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26hpXS-u5da4Boyn2o15LddSj-lfOi5JNmQfdCBLpnYhfvdFxipPghqA8upx1PGANJe5istObyUnsQCGZG5Cw-HC&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e693]
+            - generic [ref=e695]:
+              - img [ref=e697]
+              - generic [ref=e700]: TRIPR
+              - link "Pack of 4 Men Solid Round Neck Cotton Blend Multicolor ..." [ref=e701] [cursor=pointer]:
+                - /url: /tripr-solid-men-round-neck-multicolor-t-shirt/p/itmb61333e7f6e9c?pid=TSHHGFG2NHTRU2HZ&lid=LSTTSHHGFG2NHTRU2HZHU4HAN&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_17&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26hpXS-u5da4Boyn2o15LddSj-lfOi5JNmQfdCBLpnYhfvdFxipPghqA8upx1PGANJe5istObyUnsQCGZG5Cw-HC&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - link "₹440 ₹1,999 77% off" [ref=e702] [cursor=pointer]:
+                - /url: /tripr-solid-men-round-neck-multicolor-t-shirt/p/itmb61333e7f6e9c?pid=TSHHGFG2NHTRU2HZ&lid=LSTTSHHGFG2NHTRU2HZHU4HAN&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_17&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26hpXS-u5da4Boyn2o15LddSj-lfOi5JNmQfdCBLpnYhfvdFxipPghqA8upx1PGANJe5istObyUnsQCGZG5Cw-HC&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e703]:
+                  - generic [ref=e704]: ₹440
+                  - generic [ref=e705]: ₹1,999
+                  - generic [ref=e706]: 77% off
+              - generic [ref=e709]: Hot Deal
+          - generic [ref=e711]:
+            - link [ref=e712] [cursor=pointer]:
+              - /url: /eyebogler-striped-men-polo-neck-dark-blue-t-shirt/p/itme812b491fb5c9?pid=TSHHBTAHSUM6GV9Q&lid=LSTTSHHBTAHSUM6GV9QZ8SQGT&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_18&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26gyx2jsO-BkhJ4XGhUHNngrk5PVkCGfkJjxM8zpuZYVlL2_5GcBpTECDRevFoJs9rzzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e719]
+            - generic [ref=e721]:
+              - img [ref=e723]
+              - generic [ref=e726]: EyeBogler
+              - link "Men Striped Polo Neck Cotton Blend Dark Blue T-Shirt" [ref=e727] [cursor=pointer]:
+                - /url: /eyebogler-striped-men-polo-neck-dark-blue-t-shirt/p/itme812b491fb5c9?pid=TSHHBTAHSUM6GV9Q&lid=LSTTSHHBTAHSUM6GV9QZ8SQGT&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_18&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26gyx2jsO-BkhJ4XGhUHNngrk5PVkCGfkJjxM8zpuZYVlL2_5GcBpTECDRevFoJs9rzzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - link "₹264 ₹1,299 79% off" [ref=e728] [cursor=pointer]:
+                - /url: /eyebogler-striped-men-polo-neck-dark-blue-t-shirt/p/itme812b491fb5c9?pid=TSHHBTAHSUM6GV9Q&lid=LSTTSHHBTAHSUM6GV9QZ8SQGT&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_18&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26gyx2jsO-BkhJ4XGhUHNngrk5PVkCGfkJjxM8zpuZYVlL2_5GcBpTECDRevFoJs9rzzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e729]:
+                  - generic [ref=e730]: ₹264
+                  - generic [ref=e731]: ₹1,299
+                  - generic [ref=e732]: 79% off
+              - generic [ref=e735]: Hot Deal
+          - generic [ref=e737]:
+            - link [ref=e738] [cursor=pointer]:
+              - /url: /rockinretailz-colorblock-men-round-neck-multicolor-t-shirt/p/itmc9b224d9164c8?pid=TSHHNEYRSHVS59YU&lid=LSTTSHHNEYRSHVS59YUJZEYBV&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_19&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHNEYRSHVS59YU.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e745]
+            - generic [ref=e747]:
+              - generic [ref=e748]: ROCKINRETAILZ
+              - link "Men Colorblock Round Neck Polyester Multicolor T-Shirt" [ref=e749] [cursor=pointer]:
+                - /url: /rockinretailz-colorblock-men-round-neck-multicolor-t-shirt/p/itmc9b224d9164c8?pid=TSHHNEYRSHVS59YU&lid=LSTTSHHNEYRSHVS59YUJZEYBV&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_19&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHNEYRSHVS59YU.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - link "₹403 ₹1,199 66% off" [ref=e750] [cursor=pointer]:
+                - /url: /rockinretailz-colorblock-men-round-neck-multicolor-t-shirt/p/itmc9b224d9164c8?pid=TSHHNEYRSHVS59YU&lid=LSTTSHHNEYRSHVS59YUJZEYBV&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_19&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHNEYRSHVS59YU.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e751]:
+                  - generic [ref=e752]: ₹403
+                  - generic [ref=e753]: ₹1,199
+                  - generic [ref=e754]: 66% off
+              - generic [ref=e757]: Hot Deal
+          - generic [ref=e759]:
+            - link [ref=e760] [cursor=pointer]:
+              - /url: /triptee-solid-men-round-neck-green-t-shirt/p/itme10fdcf801563?pid=TSHHEK4Q7FYGMCDP&lid=LSTTSHHEK4Q7FYGMCDPEW8AHA&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_20&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHEK4Q7FYGMCDP.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e767]
+            - generic [ref=e769]:
+              - generic [ref=e770]: Triptee
+              - link "Men Solid Round Neck Cotton Blend Green T-Shirt" [ref=e771] [cursor=pointer]:
+                - /url: /triptee-solid-men-round-neck-green-t-shirt/p/itme10fdcf801563?pid=TSHHEK4Q7FYGMCDP&lid=LSTTSHHEK4Q7FYGMCDPEW8AHA&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_20&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHEK4Q7FYGMCDP.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e773]
+              - link "₹270 ₹1,499 81% off" [ref=e774] [cursor=pointer]:
+                - /url: /triptee-solid-men-round-neck-green-t-shirt/p/itme10fdcf801563?pid=TSHHEK4Q7FYGMCDP&lid=LSTTSHHEK4Q7FYGMCDPEW8AHA&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_20&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHEK4Q7FYGMCDP.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e775]:
+                  - generic [ref=e776]: ₹270
+                  - generic [ref=e777]: ₹1,499
+                  - generic [ref=e778]: 81% off
+              - generic [ref=e781]: Hot Deal
+        - generic [ref=e783]:
+          - generic [ref=e785]:
+            - link [ref=e786] [cursor=pointer]:
+              - /url: /london-colors-solid-men-round-neck-white-t-shirt/p/itm0e434f02fecd0?pid=TSHHGG7HHXTYQUU3&lid=LSTTSHHGG7HHXTYQUU39TX5OA&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_21&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26janChQJ-hSpq5_2tWPYZI1fcAuOSdk6VJvIgba_uSKKjbPOzNyOGkZe6vBPrZjiZjzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e793]
+            - generic [ref=e795]:
+              - img [ref=e797]
+              - generic [ref=e800]: LONDON COLORS
+              - link "Men Solid Round Neck Pure Cotton White T-Shirt" [ref=e801] [cursor=pointer]:
+                - /url: /london-colors-solid-men-round-neck-white-t-shirt/p/itm0e434f02fecd0?pid=TSHHGG7HHXTYQUU3&lid=LSTTSHHGG7HHXTYQUU39TX5OA&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_21&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26janChQJ-hSpq5_2tWPYZI1fcAuOSdk6VJvIgba_uSKKjbPOzNyOGkZe6vBPrZjiZjzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e803]
+              - link "₹271 ₹599 54% off" [ref=e804] [cursor=pointer]:
+                - /url: /london-colors-solid-men-round-neck-white-t-shirt/p/itm0e434f02fecd0?pid=TSHHGG7HHXTYQUU3&lid=LSTTSHHGG7HHXTYQUU39TX5OA&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_21&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26janChQJ-hSpq5_2tWPYZI1fcAuOSdk6VJvIgba_uSKKjbPOzNyOGkZe6vBPrZjiZjzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e805]:
+                  - generic [ref=e806]: ₹271
+                  - generic [ref=e807]: ₹599
+                  - generic [ref=e808]: 54% off
+              - generic [ref=e811]: Hot Deal
+          - generic [ref=e813]:
+            - link [ref=e814] [cursor=pointer]:
+              - /url: /tripr-solid-men-round-neck-multicolor-t-shirt/p/itm519bdf30b4a74?pid=TSHH8CNZWFRKZJ6N&lid=LSTTSHH8CNZWFRKZJ6N5KQZH5&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_22&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26jmro_cK84ctQ4Ya2CC4I4bDo7cLeGdAZOwKMqJem9asdMafBeEpgQHfqZX76d8Xz1Jc-uAxHOZGAhS6ZwEraQ5&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e821]
+            - generic [ref=e823]:
+              - img [ref=e825]
+              - generic [ref=e828]: TRIPR
+              - link "Pack of 4 Men Solid Round Neck Cotton Blend Multicolor ..." [ref=e829] [cursor=pointer]:
+                - /url: /tripr-solid-men-round-neck-multicolor-t-shirt/p/itm519bdf30b4a74?pid=TSHH8CNZWFRKZJ6N&lid=LSTTSHH8CNZWFRKZJ6N5KQZH5&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_22&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26jmro_cK84ctQ4Ya2CC4I4bDo7cLeGdAZOwKMqJem9asdMafBeEpgQHfqZX76d8Xz1Jc-uAxHOZGAhS6ZwEraQ5&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - link "₹440 ₹1,999 77% off" [ref=e830] [cursor=pointer]:
+                - /url: /tripr-solid-men-round-neck-multicolor-t-shirt/p/itm519bdf30b4a74?pid=TSHH8CNZWFRKZJ6N&lid=LSTTSHH8CNZWFRKZJ6N5KQZH5&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_22&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26jmro_cK84ctQ4Ya2CC4I4bDo7cLeGdAZOwKMqJem9asdMafBeEpgQHfqZX76d8Xz1Jc-uAxHOZGAhS6ZwEraQ5&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e831]:
+                  - generic [ref=e832]: ₹440
+                  - generic [ref=e833]: ₹1,999
+                  - generic [ref=e834]: 77% off
+          - generic [ref=e836]:
+            - link [ref=e837] [cursor=pointer]:
+              - /url: /kajaru-printed-men-round-neck-black-white-t-shirt/p/itmb14bfa8ac5b6d?pid=TSHGXRHZTJQTFHXR&lid=LSTTSHGXRHZTJQTFHXR66PNV4&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_23&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHGXRHZTJQTFHXR.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e844]
+            - generic [ref=e846]:
+              - generic [ref=e847]: KAJARU
+              - link "Men Printed Round Neck Polyester Black, White T-Shirt" [ref=e848] [cursor=pointer]:
+                - /url: /kajaru-printed-men-round-neck-black-white-t-shirt/p/itmb14bfa8ac5b6d?pid=TSHGXRHZTJQTFHXR&lid=LSTTSHGXRHZTJQTFHXR66PNV4&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_23&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHGXRHZTJQTFHXR.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e850]
+              - link "₹175 ₹1,399 87% off" [ref=e851] [cursor=pointer]:
+                - /url: /kajaru-printed-men-round-neck-black-white-t-shirt/p/itmb14bfa8ac5b6d?pid=TSHGXRHZTJQTFHXR&lid=LSTTSHGXRHZTJQTFHXR66PNV4&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_23&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHGXRHZTJQTFHXR.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e852]:
+                  - generic [ref=e853]: ₹175
+                  - generic [ref=e854]: ₹1,399
+                  - generic [ref=e855]: 87% off
+              - generic [ref=e858]: Hot Deal
+          - generic [ref=e860]:
+            - link [ref=e861] [cursor=pointer]:
+              - /url: /vebnor-solid-men-polo-neck-grey-t-shirt/p/itmdef0297692fdf?pid=TSHHBZU7C52GJRWW&lid=LSTTSHHBZU7C52GJRWWFUBKVC&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_24&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHBZU7C52GJRWW.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e868]
+            - generic [ref=e870]:
+              - generic [ref=e871]: VeBNoR
+              - link "Men Solid Polo Neck Polyester Grey T-Shirt" [ref=e872] [cursor=pointer]:
+                - /url: /vebnor-solid-men-polo-neck-grey-t-shirt/p/itmdef0297692fdf?pid=TSHHBZU7C52GJRWW&lid=LSTTSHHBZU7C52GJRWWFUBKVC&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_24&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHBZU7C52GJRWW.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e874]
+              - link "₹248 ₹999 75% off" [ref=e875] [cursor=pointer]:
+                - /url: /vebnor-solid-men-polo-neck-grey-t-shirt/p/itmdef0297692fdf?pid=TSHHBZU7C52GJRWW&lid=LSTTSHHBZU7C52GJRWWFUBKVC&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_24&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHBZU7C52GJRWW.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e876]:
+                  - generic [ref=e877]: ₹248
+                  - generic [ref=e878]: ₹999
+                  - generic [ref=e879]: 75% off
+              - generic [ref=e882]: Hot Deal
+        - generic [ref=e884]:
+          - generic [ref=e886]:
+            - link [ref=e887] [cursor=pointer]:
+              - /url: /kajaru-printed-men-round-neck-black-grey-t-shirt/p/itm0a87cda0df5dc?pid=TSHH2GHAVGDHGM6Q&lid=LSTTSHH2GHAVGDHGM6QRVVYY6&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_25&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHH2GHAVGDHGM6Q.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e894]
+            - generic [ref=e896]:
+              - generic [ref=e897]: KAJARU
+              - link "Men Printed Round Neck Polyester Black, Grey T-Shirt" [ref=e898] [cursor=pointer]:
+                - /url: /kajaru-printed-men-round-neck-black-grey-t-shirt/p/itm0a87cda0df5dc?pid=TSHH2GHAVGDHGM6Q&lid=LSTTSHH2GHAVGDHGM6QRVVYY6&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_25&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHH2GHAVGDHGM6Q.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e900]
+              - link "₹163 ₹1,499 89% off" [ref=e901] [cursor=pointer]:
+                - /url: /kajaru-printed-men-round-neck-black-grey-t-shirt/p/itm0a87cda0df5dc?pid=TSHH2GHAVGDHGM6Q&lid=LSTTSHH2GHAVGDHGM6QRVVYY6&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_25&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHH2GHAVGDHGM6Q.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e902]:
+                  - generic [ref=e903]: ₹163
+                  - generic [ref=e904]: ₹1,499
+                  - generic [ref=e905]: 89% off
+              - generic [ref=e908]: Only few left
+          - generic [ref=e910]:
+            - link [ref=e911] [cursor=pointer]:
+              - /url: /vebnor-self-design-men-mandarin-collar-yellow-t-shirt/p/itm8f9cc4d4e49b1?pid=TSHH5Y5FNX3MUDHG&lid=LSTTSHH5Y5FNX3MUDHGM6ONNC&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_26&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHH5Y5FNX3MUDHG.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e918]
+            - generic [ref=e920]:
+              - generic [ref=e921]: VeBNoR
+              - link "Men Self Design Mandarin Collar Polyester Yellow T-Shir..." [ref=e922] [cursor=pointer]:
+                - /url: /vebnor-self-design-men-mandarin-collar-yellow-t-shirt/p/itm8f9cc4d4e49b1?pid=TSHH5Y5FNX3MUDHG&lid=LSTTSHH5Y5FNX3MUDHGM6ONNC&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_26&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHH5Y5FNX3MUDHG.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e924]
+              - link "₹248 ₹999 75% off" [ref=e925] [cursor=pointer]:
+                - /url: /vebnor-self-design-men-mandarin-collar-yellow-t-shirt/p/itm8f9cc4d4e49b1?pid=TSHH5Y5FNX3MUDHG&lid=LSTTSHH5Y5FNX3MUDHGM6ONNC&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_26&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHH5Y5FNX3MUDHG.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e926]:
+                  - generic [ref=e927]: ₹248
+                  - generic [ref=e928]: ₹999
+                  - generic [ref=e929]: 75% off
+              - generic [ref=e932]: Hot Deal
+          - generic [ref=e934]:
+            - link [ref=e935] [cursor=pointer]:
+              - /url: /yazole-solid-men-round-neck-light-blue-green-t-shirt/p/itm1abe32b6eced8?pid=TSHHFKT3TQYSV3HG&lid=LSTTSHHFKT3TQYSV3HGLRD91O&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_27&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26g0Xa4Aa7Oy-U_aYGm6BX50-2qJGuBCATWohX5pkUSmACTtqw0_qNHK8S2TMxPMw5HzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e942]
+            - generic [ref=e944]:
+              - img [ref=e946]
+              - generic [ref=e949]: Yazole
+              - link "Pack of 2 Men Solid Round Neck Cotton Blend Light Blue,..." [ref=e950] [cursor=pointer]:
+                - /url: /yazole-solid-men-round-neck-light-blue-green-t-shirt/p/itm1abe32b6eced8?pid=TSHHFKT3TQYSV3HG&lid=LSTTSHHFKT3TQYSV3HGLRD91O&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_27&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26g0Xa4Aa7Oy-U_aYGm6BX50-2qJGuBCATWohX5pkUSmACTtqw0_qNHK8S2TMxPMw5HzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e952]
+              - link "₹358 ₹2,999 88% off" [ref=e953] [cursor=pointer]:
+                - /url: /yazole-solid-men-round-neck-light-blue-green-t-shirt/p/itm1abe32b6eced8?pid=TSHHFKT3TQYSV3HG&lid=LSTTSHHFKT3TQYSV3HGLRD91O&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_27&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26g0Xa4Aa7Oy-U_aYGm6BX50-2qJGuBCATWohX5pkUSmACTtqw0_qNHK8S2TMxPMw5HzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e954]:
+                  - generic [ref=e955]: ₹358
+                  - generic [ref=e956]: ₹2,999
+                  - generic [ref=e957]: 88% off
+          - generic [ref=e959]:
+            - link [ref=e960] [cursor=pointer]:
+              - /url: /creation-london-hills-solid-men-henley-neck-brown-t-shirt/p/itm1644a1c054aa0?pid=TSHHN2TDYT59RHFK&lid=LSTTSHHN2TDYT59RHFKQLWA8F&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_28&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26iHZzPcTGXgU9x8gty97diXvomdFqyBi2dIbbnqVmmelg5XoazOHFo5Apmogz6jMAHzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e967]
+            - generic [ref=e969]:
+              - img [ref=e971]
+              - generic [ref=e974]: Creation By London Hills
+              - link "Men Solid Henley Neck Cotton Blend Brown T-Shirt" [ref=e975] [cursor=pointer]:
+                - /url: /creation-london-hills-solid-men-henley-neck-brown-t-shirt/p/itm1644a1c054aa0?pid=TSHHN2TDYT59RHFK&lid=LSTTSHHN2TDYT59RHFKQLWA8F&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_28&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26iHZzPcTGXgU9x8gty97diXvomdFqyBi2dIbbnqVmmelg5XoazOHFo5Apmogz6jMAHzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e977]
+              - link "₹306 ₹1,299 76% off" [ref=e978] [cursor=pointer]:
+                - /url: /creation-london-hills-solid-men-henley-neck-brown-t-shirt/p/itm1644a1c054aa0?pid=TSHHN2TDYT59RHFK&lid=LSTTSHHN2TDYT59RHFKQLWA8F&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_28&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26iHZzPcTGXgU9x8gty97diXvomdFqyBi2dIbbnqVmmelg5XoazOHFo5Apmogz6jMAHzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e979]:
+                  - generic [ref=e980]: ₹306
+                  - generic [ref=e981]: ₹1,299
+                  - generic [ref=e982]: 76% off
+        - generic [ref=e984]:
+          - generic [ref=e986]:
+            - link [ref=e987] [cursor=pointer]:
+              - /url: /try-solid-men-hooded-neck-black-t-shirt/p/itmcb265c975536d?pid=TSHG5JWMQXVFTHHM&lid=LSTTSHG5JWMQXVFTHHMNQ4YGS&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_29&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHG5JWMQXVFTHHM.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e994]
+            - generic [ref=e996]:
+              - generic [ref=e997]: Try This
+              - link "Men Solid Hooded Neck Cotton Blend Black T-Shirt" [ref=e998] [cursor=pointer]:
+                - /url: /try-solid-men-hooded-neck-black-t-shirt/p/itmcb265c975536d?pid=TSHG5JWMQXVFTHHM&lid=LSTTSHG5JWMQXVFTHHMNQ4YGS&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_29&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHG5JWMQXVFTHHM.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - link "₹178 ₹999 82% off" [ref=e999] [cursor=pointer]:
+                - /url: /try-solid-men-hooded-neck-black-t-shirt/p/itmcb265c975536d?pid=TSHG5JWMQXVFTHHM&lid=LSTTSHG5JWMQXVFTHHMNQ4YGS&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_29&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHG5JWMQXVFTHHM.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e1000]:
+                  - generic [ref=e1001]: ₹178
+                  - generic [ref=e1002]: ₹999
+                  - generic [ref=e1003]: 82% off
+              - generic [ref=e1006]: Hot Deal
+          - generic [ref=e1008]:
+            - link [ref=e1009] [cursor=pointer]:
+              - /url: /vebnor-solid-men-polo-neck-green-t-shirt/p/itmf5a78966d2102?pid=TSHH7URFHG3UXCJS&lid=LSTTSHH7URFHG3UXCJSBOC1Z3&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_30&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHH7URFHG3UXCJS.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e1016]
+            - generic [ref=e1018]:
+              - generic [ref=e1019]: VeBNoR
+              - link "Men Solid Polo Neck Polyester Green T-Shirt" [ref=e1020] [cursor=pointer]:
+                - /url: /vebnor-solid-men-polo-neck-green-t-shirt/p/itmf5a78966d2102?pid=TSHH7URFHG3UXCJS&lid=LSTTSHH7URFHG3UXCJSBOC1Z3&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_30&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHH7URFHG3UXCJS.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e1022]
+              - link "₹248 ₹999 75% off" [ref=e1023] [cursor=pointer]:
+                - /url: /vebnor-solid-men-polo-neck-green-t-shirt/p/itmf5a78966d2102?pid=TSHH7URFHG3UXCJS&lid=LSTTSHH7URFHG3UXCJSBOC1Z3&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_30&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHH7URFHG3UXCJS.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e1024]:
+                  - generic [ref=e1025]: ₹248
+                  - generic [ref=e1026]: ₹999
+                  - generic [ref=e1027]: 75% off
+              - generic [ref=e1030]: Hot Deal
+          - generic [ref=e1032]:
+            - link [ref=e1033] [cursor=pointer]:
+              - /url: /eyebogler-striped-men-zip-neck-white-blue-yellow-t-shirt/p/itm28e3b4600c491?pid=TSHGA4MHHCMZJZEF&lid=LSTTSHGA4MHHCMZJZEFRDIGV2&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_31&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26j8UlR2-h84vmgM9-UunghMpW5__P8SSkJh3P40NroopgWTdkO3_7QEI4VCOPwuiojzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e1040]
+            - generic [ref=e1042]:
+              - img [ref=e1044]
+              - generic [ref=e1047]: EyeBogler
+              - link "Men Striped Zip Neck Cotton Blend White, Blue, Yellow T..." [ref=e1048] [cursor=pointer]:
+                - /url: /eyebogler-striped-men-zip-neck-white-blue-yellow-t-shirt/p/itm28e3b4600c491?pid=TSHGA4MHHCMZJZEF&lid=LSTTSHGA4MHHCMZJZEFRDIGV2&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_31&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26j8UlR2-h84vmgM9-UunghMpW5__P8SSkJh3P40NroopgWTdkO3_7QEI4VCOPwuiojzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - link "₹270 ₹1,299 79% off" [ref=e1049] [cursor=pointer]:
+                - /url: /eyebogler-striped-men-zip-neck-white-blue-yellow-t-shirt/p/itm28e3b4600c491?pid=TSHGA4MHHCMZJZEF&lid=LSTTSHGA4MHHCMZJZEFRDIGV2&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_31&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26j8UlR2-h84vmgM9-UunghMpW5__P8SSkJh3P40NroopgWTdkO3_7QEI4VCOPwuiojzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e1050]:
+                  - generic [ref=e1051]: ₹270
+                  - generic [ref=e1052]: ₹1,299
+                  - generic [ref=e1053]: 79% off
+              - generic [ref=e1056]: Hot Deal
+          - generic [ref=e1058]:
+            - link [ref=e1059] [cursor=pointer]:
+              - /url: /tripr-solid-men-round-neck-multicolor-t-shirt/p/itme8d3554646bae?pid=TSHH7USHTU6VAVZA&lid=LSTTSHH7USHTU6VAVZAN2GRWV&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_32&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26jm1sgWjtEZaDem3lBz0xEcOH8zFZ3_9rmUGwyjOV-vFye5--NEIc31RtXS1zZJ-02D6KmoFHP34zltTIt-ZcGd&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e1066]
+            - generic [ref=e1068]:
+              - img [ref=e1070]
+              - generic [ref=e1073]: TRIPR
+              - link "Pack of 2 Men Solid Round Neck Cotton Blend Multicolor ..." [ref=e1074] [cursor=pointer]:
+                - /url: /tripr-solid-men-round-neck-multicolor-t-shirt/p/itme8d3554646bae?pid=TSHH7USHTU6VAVZA&lid=LSTTSHH7USHTU6VAVZAN2GRWV&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_32&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26jm1sgWjtEZaDem3lBz0xEcOH8zFZ3_9rmUGwyjOV-vFye5--NEIc31RtXS1zZJ-02D6KmoFHP34zltTIt-ZcGd&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - link "₹302 ₹1,499 79% off" [ref=e1075] [cursor=pointer]:
+                - /url: /tripr-solid-men-round-neck-multicolor-t-shirt/p/itme8d3554646bae?pid=TSHH7USHTU6VAVZA&lid=LSTTSHH7USHTU6VAVZAN2GRWV&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_32&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26jm1sgWjtEZaDem3lBz0xEcOH8zFZ3_9rmUGwyjOV-vFye5--NEIc31RtXS1zZJ-02D6KmoFHP34zltTIt-ZcGd&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e1076]:
+                  - generic [ref=e1077]: ₹302
+                  - generic [ref=e1078]: ₹1,499
+                  - generic [ref=e1079]: 79% off
+        - generic [ref=e1081]:
+          - generic [ref=e1083]:
+            - link [ref=e1084] [cursor=pointer]:
+              - /url: /vebnor-solid-men-polo-neck-pink-t-shirt/p/itma5dfc620e35b9?pid=TSHGRS6KGTWD2SHC&lid=LSTTSHGRS6KGTWD2SHC0JIA59&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_33&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHGRS6KGTWD2SHC.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e1091]
+            - generic [ref=e1093]:
+              - generic [ref=e1094]: VeBNoR
+              - link "Men Solid Polo Neck Polyester Pink T-Shirt" [ref=e1095] [cursor=pointer]:
+                - /url: /vebnor-solid-men-polo-neck-pink-t-shirt/p/itma5dfc620e35b9?pid=TSHGRS6KGTWD2SHC&lid=LSTTSHGRS6KGTWD2SHC0JIA59&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_33&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHGRS6KGTWD2SHC.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e1097]
+              - link "₹259 ₹999 74% off" [ref=e1098] [cursor=pointer]:
+                - /url: /vebnor-solid-men-polo-neck-pink-t-shirt/p/itma5dfc620e35b9?pid=TSHGRS6KGTWD2SHC&lid=LSTTSHGRS6KGTWD2SHC0JIA59&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_33&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHGRS6KGTWD2SHC.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e1099]:
+                  - generic [ref=e1100]: ₹259
+                  - generic [ref=e1101]: ₹999
+                  - generic [ref=e1102]: 74% off
+          - generic [ref=e1104]:
+            - link [ref=e1105] [cursor=pointer]:
+              - /url: /vebnor-self-design-men-mandarin-collar-blue-t-shirt/p/itmd4def678b1c1b?pid=TSHH96JHBPAV26HW&lid=LSTTSHH96JHBPAV26HWLKNJAA&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_34&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHH96JHBPAV26HW.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e1112]
+            - generic [ref=e1114]:
+              - generic [ref=e1115]: VeBNoR
+              - link "Men Self Design Mandarin Collar Polyester Blue T-Shirt" [ref=e1116] [cursor=pointer]:
+                - /url: /vebnor-self-design-men-mandarin-collar-blue-t-shirt/p/itmd4def678b1c1b?pid=TSHH96JHBPAV26HW&lid=LSTTSHH96JHBPAV26HWLKNJAA&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_34&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHH96JHBPAV26HW.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e1118]
+              - link "₹248 ₹999 75% off" [ref=e1119] [cursor=pointer]:
+                - /url: /vebnor-self-design-men-mandarin-collar-blue-t-shirt/p/itmd4def678b1c1b?pid=TSHH96JHBPAV26HW&lid=LSTTSHH96JHBPAV26HWLKNJAA&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_34&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHH96JHBPAV26HW.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e1120]:
+                  - generic [ref=e1121]: ₹248
+                  - generic [ref=e1122]: ₹999
+                  - generic [ref=e1123]: 75% off
+              - generic [ref=e1126]: Hot Deal
+          - generic [ref=e1128]:
+            - link [ref=e1129] [cursor=pointer]:
+              - /url: /roadster-printed-men-round-neck-green-t-shirt/p/itm98121fcf2452a?pid=TSHGDK55MERYNCHA&lid=LSTTSHGDK55MERYNCHAEKWRLL&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_35&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHGDK55MERYNCHA.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e1136]
+            - generic [ref=e1138]:
+              - generic [ref=e1139]: Roadster
+              - link "Men Printed Round Neck Pure Cotton Green T-Shirt" [ref=e1140] [cursor=pointer]:
+                - /url: /roadster-printed-men-round-neck-green-t-shirt/p/itm98121fcf2452a?pid=TSHGDK55MERYNCHA&lid=LSTTSHGDK55MERYNCHAEKWRLL&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_35&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHGDK55MERYNCHA.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e1142]
+              - link "₹225 ₹799 71% off" [ref=e1143] [cursor=pointer]:
+                - /url: /roadster-printed-men-round-neck-green-t-shirt/p/itm98121fcf2452a?pid=TSHGDK55MERYNCHA&lid=LSTTSHGDK55MERYNCHAEKWRLL&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_35&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHGDK55MERYNCHA.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e1144]:
+                  - generic [ref=e1145]: ₹225
+                  - generic [ref=e1146]: ₹799
+                  - generic [ref=e1147]: 71% off
+              - generic [ref=e1150]: Hot Deal
+          - generic [ref=e1152]:
+            - link [ref=e1153] [cursor=pointer]:
+              - /url: /fashiontrendy-self-design-men-round-neck-black-t-shirt/p/itmb635a625a074c?pid=TSHHK5Z9NEG4BMVH&lid=LSTTSHHK5Z9NEG4BMVHZC3PFO&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_36&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHK5Z9NEG4BMVH.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e1160]
+            - generic [ref=e1162]:
+              - generic [ref=e1163]: FASHIONTRENDY
+              - link "Men Self Design Round Neck Cotton Blend Black T-Shirt" [ref=e1164] [cursor=pointer]:
+                - /url: /fashiontrendy-self-design-men-round-neck-black-t-shirt/p/itmb635a625a074c?pid=TSHHK5Z9NEG4BMVH&lid=LSTTSHHK5Z9NEG4BMVHZC3PFO&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_36&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHK5Z9NEG4BMVH.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e1166]
+              - link "₹208 ₹499 58% off" [ref=e1167] [cursor=pointer]:
+                - /url: /fashiontrendy-self-design-men-round-neck-black-t-shirt/p/itmb635a625a074c?pid=TSHHK5Z9NEG4BMVH&lid=LSTTSHHK5Z9NEG4BMVHZC3PFO&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_36&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHHK5Z9NEG4BMVH.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e1168]:
+                  - generic [ref=e1169]: ₹208
+                  - generic [ref=e1170]: ₹499
+                  - generic [ref=e1171]: 58% off
+              - generic [ref=e1174]: Hot Deal
+        - generic [ref=e1176]:
+          - generic [ref=e1178]:
+            - link [ref=e1179] [cursor=pointer]:
+              - /url: /tripr-solid-men-round-neck-black-grey-t-shirt/p/itm23ca3ff5457bf?pid=TSHH8CNZAU2GGUDW&lid=LSTTSHH8CNZAU2GGUDWKI7DBM&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_37&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26iguq55vNE9w0n9e56FmYxT2DafPZ_II3bYJEGrFZzjHR7kTiCvr3ZHvVoGHj9IjoaD6KmoFHP34zltTIt-ZcGd&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e1186]
+            - generic [ref=e1188]:
+              - img [ref=e1190]
+              - generic [ref=e1193]: TRIPR
+              - link "Pack of 2 Men Solid Round Neck Cotton Blend Black, Grey..." [ref=e1194] [cursor=pointer]:
+                - /url: /tripr-solid-men-round-neck-black-grey-t-shirt/p/itm23ca3ff5457bf?pid=TSHH8CNZAU2GGUDW&lid=LSTTSHH8CNZAU2GGUDWKI7DBM&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_37&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26iguq55vNE9w0n9e56FmYxT2DafPZ_II3bYJEGrFZzjHR7kTiCvr3ZHvVoGHj9IjoaD6KmoFHP34zltTIt-ZcGd&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e1196]
+              - link "₹289 ₹1,499 80% off" [ref=e1197] [cursor=pointer]:
+                - /url: /tripr-solid-men-round-neck-black-grey-t-shirt/p/itm23ca3ff5457bf?pid=TSHH8CNZAU2GGUDW&lid=LSTTSHH8CNZAU2GGUDWKI7DBM&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_37&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26iguq55vNE9w0n9e56FmYxT2DafPZ_II3bYJEGrFZzjHR7kTiCvr3ZHvVoGHj9IjoaD6KmoFHP34zltTIt-ZcGd&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e1198]:
+                  - generic [ref=e1199]: ₹289
+                  - generic [ref=e1200]: ₹1,499
+                  - generic [ref=e1201]: 80% off
+          - generic [ref=e1203]:
+            - link [ref=e1204] [cursor=pointer]:
+              - /url: /leotude-printed-men-round-neck-maroon-t-shirt/p/itm007da7fbd0dad?pid=TSHHEGYASWVPMUYR&lid=LSTTSHHEGYASWVPMUYRFQNIWK&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_38&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26jspM88mtXXG_o6UjVfYhOLL1YMsCMZ9IWEUf5J7Do1KVHIlx6tpbSj3nlnQ1FZpQvzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e1211]
+            - generic [ref=e1213]:
+              - img [ref=e1215]
+              - generic [ref=e1218]: Leotude
+              - link "Men Printed Round Neck Cotton Blend Maroon T-Shirt" [ref=e1219] [cursor=pointer]:
+                - /url: /leotude-printed-men-round-neck-maroon-t-shirt/p/itm007da7fbd0dad?pid=TSHHEGYASWVPMUYR&lid=LSTTSHHEGYASWVPMUYRFQNIWK&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_38&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26jspM88mtXXG_o6UjVfYhOLL1YMsCMZ9IWEUf5J7Do1KVHIlx6tpbSj3nlnQ1FZpQvzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e1221]
+              - link "₹268 ₹1,099 75% off" [ref=e1222] [cursor=pointer]:
+                - /url: /leotude-printed-men-round-neck-maroon-t-shirt/p/itm007da7fbd0dad?pid=TSHHEGYASWVPMUYR&lid=LSTTSHHEGYASWVPMUYRFQNIWK&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_38&otracker=search&fm=organic&iid=en_wWMhh8Kz2maF5GuvCO82FP4K_i-7kSoLl2LcXk8b26jspM88mtXXG_o6UjVfYhOLL1YMsCMZ9IWEUf5J7Do1KVHIlx6tpbSj3nlnQ1FZpQvzM3sGp8r6Q3Z_yxB-rC2b&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e1223]:
+                  - generic [ref=e1224]: ₹268
+                  - generic [ref=e1225]: ₹1,099
+                  - generic [ref=e1226]: 75% off
+          - generic [ref=e1228]:
+            - link [ref=e1229] [cursor=pointer]:
+              - /url: /try-colorblock-men-round-neck-black-grey-t-shirt/p/itm8cff5d7dc8343?pid=TSHG9RJEMSZPYSRR&lid=LSTTSHG9RJEMSZPYSRRUESUDA&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_39&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHG9RJEMSZPYSRR.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e1236]
+            - generic [ref=e1238]:
+              - generic [ref=e1239]: Try This
+              - link "Men Colorblock Round Neck Cotton Blend Black, Grey T-Sh..." [ref=e1240] [cursor=pointer]:
+                - /url: /try-colorblock-men-round-neck-black-grey-t-shirt/p/itm8cff5d7dc8343?pid=TSHG9RJEMSZPYSRR&lid=LSTTSHG9RJEMSZPYSRRUESUDA&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_39&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHG9RJEMSZPYSRR.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - link "₹134 ₹999 86% off" [ref=e1241] [cursor=pointer]:
+                - /url: /try-colorblock-men-round-neck-black-grey-t-shirt/p/itm8cff5d7dc8343?pid=TSHG9RJEMSZPYSRR&lid=LSTTSHG9RJEMSZPYSRRUESUDA&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_39&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHG9RJEMSZPYSRR.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e1242]:
+                  - generic [ref=e1243]: ₹134
+                  - generic [ref=e1244]: ₹999
+                  - generic [ref=e1245]: 86% off
+              - generic [ref=e1248]: Lowest price in the year
+          - generic [ref=e1250]:
+            - link [ref=e1251] [cursor=pointer]:
+              - /url: /vebnor-solid-men-polo-neck-yellow-t-shirt/p/itm271379dc248fc?pid=TSHH7UQ96QAKYQAZ&lid=LSTTSHH7UQ96QAKYQAZPN5RMA&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_40&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHH7UQ96QAKYQAZ.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e1258]
+            - generic [ref=e1260]:
+              - generic [ref=e1261]: VeBNoR
+              - link "Men Solid Polo Neck Polyester Yellow T-Shirt" [ref=e1262] [cursor=pointer]:
+                - /url: /vebnor-solid-men-polo-neck-yellow-t-shirt/p/itm271379dc248fc?pid=TSHH7UQ96QAKYQAZ&lid=LSTTSHH7UQ96QAKYQAZPN5RMA&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_40&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHH7UQ96QAKYQAZ.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+              - img [ref=e1264]
+              - link "₹250 ₹999 74% off" [ref=e1265] [cursor=pointer]:
+                - /url: /vebnor-solid-men-polo-neck-yellow-t-shirt/p/itm271379dc248fc?pid=TSHH7UQ96QAKYQAZ&lid=LSTTSHH7UQ96QAKYQAZPN5RMA&marketplace=FLIPKART&q=T-shirts&store=clo%2Fash%2Fank&srno=s_1_40&otracker=search&fm=organic&iid=b311a1ea-259a-45a1-af8a-173e77a9a69f.TSHH7UQ96QAKYQAZ.SEARCH&ppt=None&ppn=None&ssid=ioo7zd6sfk0000001782397307776&qH=0a4dc03d0231cf36&ov_redirect=true
+                - generic [ref=e1266]:
+                  - generic [ref=e1267]: ₹250
+                  - generic [ref=e1268]: ₹999
+                  - generic [ref=e1269]: 74% off
+              - generic [ref=e1272]: Hot Deal
+        - generic [ref=e1275]:
+          - generic [ref=e1276]: Page 1 of 554
+          - navigation [ref=e1277]:
+            - link "1" [ref=e1278] [cursor=pointer]:
+              - /url: /search?q=T-shirts&page=1
+            - link "2" [ref=e1279] [cursor=pointer]:
+              - /url: /search?q=T-shirts&page=2
+            - link "3" [ref=e1280] [cursor=pointer]:
+              - /url: /search?q=T-shirts&page=3
+            - link "4" [ref=e1281] [cursor=pointer]:
+              - /url: /search?q=T-shirts&page=4
+            - link "5" [ref=e1282] [cursor=pointer]:
+              - /url: /search?q=T-shirts&page=5
+            - link "6" [ref=e1283] [cursor=pointer]:
+              - /url: /search?q=T-shirts&page=6
+            - link "7" [ref=e1284] [cursor=pointer]:
+              - /url: /search?q=T-shirts&page=7
+            - link "8" [ref=e1285] [cursor=pointer]:
+              - /url: /search?q=T-shirts&page=8
+            - link "9" [ref=e1286] [cursor=pointer]:
+              - /url: /search?q=T-shirts&page=9
+            - link "10" [ref=e1287] [cursor=pointer]:
+              - /url: /search?q=T-shirts&page=10
+            - link "Next" [ref=e1288] [cursor=pointer]:
+              - /url: /search?q=T-shirts&page=2
+        - generic [ref=e1290]:
+          - text: Did you find what you were looking for?
+          - generic [ref=e1291]:
+            - generic [ref=e1292] [cursor=pointer]: "Yes"
+            - generic [ref=e1293] [cursor=pointer]: "No"
+    - generic [ref=e1295]:
+      - generic [ref=e1296]: Reviews for Popular Tshirts
+      - generic [ref=e1297]:
+        - generic [ref=e1298]:
+          - generic [ref=e1300]:
+            - img "KAJARU Printed Men Round Neck Black, Grey T-Shirt"
+          - generic [ref=e1301]:
+            - link "1. KAJARU Printed Men Round Ne... 3.9 7,729 Ratings&191 Reviews ₹163 89% off" [ref=e1302] [cursor=pointer]:
+              - /url: /kajaru-printed-men-round-neck-black-grey-t-shirt/p/itm0a87cda0df5dc?pid=TSHH2GHAVGDHGM6Q&marketplace=FLIPKART&ov_redirect=true
+              - generic [ref=e1304]: 1. KAJARU Printed Men Round Ne...
+              - generic [ref=e1305]:
+                - generic [ref=e1306]:
+                  - text: "3.9"
+                  - img [ref=e1307]
+                - generic [ref=e1308]:
+                  - text: 7,729 Ratings
+                  - generic [ref=e1309]: "&191 Reviews"
+              - generic [ref=e1311]:
+                - generic [ref=e1312]: ₹163
+                - generic [ref=e1313]: 89% off
+            - list [ref=e1314]:
+              - listitem [ref=e1315]: Fabric:Polyester
+              - listitem [ref=e1316]: RegularFit Round NeckT-shirt
+              - listitem [ref=e1317]: Pattern:Printed
+        - generic [ref=e1318]:
+          - generic [ref=e1319]: Most Helpful Review
+          - generic [ref=e1321]:
+            - generic [ref=e1322]:
+              - generic [ref=e1323]:
+                - text: "4"
+                - img [ref=e1324]
+              - paragraph [ref=e1325]: Nice product
+            - generic [ref=e1329]: Super and good for money😍❤
+            - generic [ref=e1331]:
+              - paragraph [ref=e1332]: Suresha KM
+              - img [ref=e1333]
+              - paragraph [ref=e1337]: Certified Buyer
+              - paragraph [ref=e1338]: May, 2025
+        - generic [ref=e1339]:
+          - generic [ref=e1340]: Recent Review
+          - generic [ref=e1342]:
+            - generic [ref=e1343]:
+              - generic [ref=e1344]:
+                - text: "5"
+                - img [ref=e1345]
+              - paragraph [ref=e1346]: Great product
+            - generic [ref=e1350]: Very nice good quality perfect size
+            - generic [ref=e1352]:
+              - paragraph [ref=e1353]: Ismail Manyar
+              - img [ref=e1354]
+              - paragraph [ref=e1358]: Certified Buyer
+              - paragraph [ref=e1359]: 18 days ago
+      - generic [ref=e1360]:
+        - generic [ref=e1361]:
+          - generic [ref=e1363]:
+            - img "ROCKINRETAILZ Colorblock Men Round Neck Multicolor T-Shirt"
+          - generic [ref=e1364]:
+            - link "2. ROCKINRETAILZ Colorblock Me... 3.9 115 Ratings&7 Reviews ₹403 66% off" [ref=e1365] [cursor=pointer]:
+              - /url: /rockinretailz-colorblock-men-round-neck-multicolor-t-shirt/p/itmc9b224d9164c8?pid=TSHHNEYRSHVS59YU&marketplace=FLIPKART&ov_redirect=true
+              - generic [ref=e1367]: 2. ROCKINRETAILZ Colorblock Me...
+              - generic [ref=e1368]:
+                - generic [ref=e1369]:
+                  - text: "3.9"
+                  - img [ref=e1370]
+                - generic [ref=e1371]:
+                  - text: 115 Ratings
+                  - generic [ref=e1372]: "&7 Reviews"
+              - generic [ref=e1374]:
+                - generic [ref=e1375]: ₹403
+                - generic [ref=e1376]: 66% off
+            - list [ref=e1377]:
+              - listitem [ref=e1378]: Fabric:Polyester
+              - listitem [ref=e1379]: RegularFit Round NeckT-shirt
+              - listitem [ref=e1380]: Pattern:Colorblock
+        - generic [ref=e1381]:
+          - generic [ref=e1382]: Most Helpful Review
+          - generic [ref=e1384]:
+            - generic [ref=e1385]:
+              - generic [ref=e1386]:
+                - text: "4"
+                - img [ref=e1387]
+              - paragraph [ref=e1388]: Pretty good
+            - generic [ref=e1392]: Nice 👍😊I am very happy😊 good quality 100 %
+            - generic [ref=e1394]:
+              - paragraph [ref=e1395]: Sujan Sarkar
+              - img [ref=e1396]
+              - paragraph [ref=e1400]: Certified Buyer
+              - paragraph [ref=e1401]: 27 days ago
+        - generic [ref=e1402]:
+          - generic [ref=e1403]: Recent Review
+          - generic [ref=e1405]:
+            - generic [ref=e1406]:
+              - generic [ref=e1407]:
+                - text: "5"
+                - img [ref=e1408]
+              - paragraph [ref=e1409]: Worth every penny
+            - generic [ref=e1413]: The print is good and the quality of the jersey can be a little better but for the price it's okay
+            - generic [ref=e1415]:
+              - paragraph [ref=e1416]: Ratna Mandal
+              - img [ref=e1417]
+              - paragraph [ref=e1421]: Certified Buyer
+              - paragraph [ref=e1422]: 1 day ago
+      - generic [ref=e1423]:
+        - generic [ref=e1424]:
+          - generic [ref=e1426]:
+            - img "Jump Cuts Printed Men Polo Neck Beige T-Shirt"
+          - generic [ref=e1427]:
+            - link "3. Jump Cuts Printed Men Polo ... 3.8 10,791 Ratings&473 Reviews ₹403 77% off" [ref=e1428] [cursor=pointer]:
+              - /url: /jump-cuts-printed-men-polo-neck-beige-t-shirt/p/itm867b2e2ba250f?pid=TSHHFDFHHHYMQZDB&marketplace=FLIPKART&ov_redirect=true
+              - generic [ref=e1430]: 3. Jump Cuts Printed Men Polo ...
+              - generic [ref=e1431]:
+                - generic [ref=e1432]:
+                  - text: "3.8"
+                  - img [ref=e1433]
+                - generic [ref=e1434]:
+                  - text: 10,791 Ratings
+                  - generic [ref=e1435]: "&473 Reviews"
+              - generic [ref=e1437]:
+                - generic [ref=e1438]: ₹403
+                - generic [ref=e1439]: 77% off
+            - list [ref=e1440]:
+              - listitem [ref=e1441]: Fabric:Cotton Blend
+              - listitem [ref=e1442]: RegularFit Polo NeckT-shirt
+              - listitem [ref=e1443]: Pattern:Printed
+        - generic [ref=e1444]:
+          - generic [ref=e1445]: Most Helpful Review
+          - generic [ref=e1447]:
+            - generic [ref=e1448]:
+              - generic [ref=e1449]:
+                - text: "4"
+                - img [ref=e1450]
+              - paragraph [ref=e1451]: Good choice
+            - generic [ref=e1455]: Quality is best 🙌🏻🙌🏻
+            - generic [ref=e1457]:
+              - paragraph [ref=e1458]: Satish Talawar
+              - img [ref=e1459]
+              - paragraph [ref=e1463]: Certified Buyer
+              - paragraph [ref=e1464]: Apr, 2025
+        - generic [ref=e1465]:
+          - generic [ref=e1466]: Recent Review
+          - generic [ref=e1468]:
+            - generic [ref=e1469]:
+              - generic [ref=e1470]:
+                - text: "1"
+                - img [ref=e1471]
+              - paragraph [ref=e1472]: Hated it!
+            - generic [ref=e1476]: Fabric is not good. Also find little damage on the corner. Don't buy it you can buy better at this rate
+            - generic [ref=e1478]:
+              - paragraph [ref=e1479]: Vishal Senma
+              - img [ref=e1480]
+              - paragraph [ref=e1484]: Certified Buyer
+              - paragraph [ref=e1485]: 15 days ago
+      - generic [ref=e1486]:
+        - generic [ref=e1487]:
+          - generic [ref=e1489]:
+            - img "Yazole Solid Men Round Neck Light Blue, Light Green T-Shirt"
+          - generic [ref=e1490]:
+            - link "4. Yazole Solid Men Round Neck... 4.1 5,496 Ratings&227 Reviews ₹358 88% off" [ref=e1491] [cursor=pointer]:
+              - /url: /yazole-solid-men-round-neck-light-blue-green-t-shirt/p/itm1abe32b6eced8?pid=TSHHFKT3TQYSV3HG&marketplace=FLIPKART&ov_redirect=true
+              - generic [ref=e1493]: 4. Yazole Solid Men Round Neck...
+              - generic [ref=e1494]:
+                - generic [ref=e1495]:
+                  - text: "4.1"
+                  - img [ref=e1496]
+                - generic [ref=e1497]:
+                  - text: 5,496 Ratings
+                  - generic [ref=e1498]: "&227 Reviews"
+              - generic [ref=e1500]:
+                - generic [ref=e1501]: ₹358
+                - generic [ref=e1502]: 88% off
+            - list [ref=e1503]:
+              - listitem [ref=e1504]: Fabric:Cotton Blend
+              - listitem [ref=e1505]: RegularFit Round NeckT-shirt
+              - listitem [ref=e1506]: Pattern:Solid
+        - generic [ref=e1507]:
+          - generic [ref=e1508]: Most Helpful Review
+          - generic [ref=e1510]:
+            - generic [ref=e1511]:
+              - generic [ref=e1512]:
+                - text: "3"
+                - img [ref=e1513]
+              - paragraph [ref=e1514]: Fair
+            - generic [ref=e1518]: Quality is superb, looks fantastic T shirt clothes material is real good amazing t shirt thanks flipkart
+            - generic [ref=e1520]:
+              - paragraph [ref=e1521]: Tarun chauhan
+              - img [ref=e1522]
+              - paragraph [ref=e1526]: Certified Buyer
+              - paragraph [ref=e1527]: 8 months ago
+        - generic [ref=e1528]:
+          - generic [ref=e1529]: Recent Review
+          - generic [ref=e1531]:
+            - generic [ref=e1532]:
+              - generic [ref=e1533]:
+                - text: "2"
+                - img [ref=e1534]
+              - paragraph [ref=e1535]: Not good
+            - generic [ref=e1539]: Pure quality product
+            - generic [ref=e1541]:
+              - paragraph [ref=e1542]: Rambabu Konde
+              - img [ref=e1543]
+              - paragraph [ref=e1547]: Certified Buyer
+              - paragraph [ref=e1548]: 10 days ago
+      - generic [ref=e1549]:
+        - generic [ref=e1550]:
+          - generic [ref=e1552]:
+            - img "Try This Colorblock Men Round Neck Black, Grey T-Shirt"
+          - generic [ref=e1553]:
+            - link "5. Try This Colorblock Men Rou... 3.9 14,459 Ratings&660 Reviews ₹134 86% off" [ref=e1554] [cursor=pointer]:
+              - /url: /try-colorblock-men-round-neck-black-grey-t-shirt/p/itm8cff5d7dc8343?pid=TSHG9RJEMSZPYSRR&marketplace=FLIPKART&ov_redirect=true
+              - generic [ref=e1556]: 5. Try This Colorblock Men Rou...
+              - generic [ref=e1557]:
+                - generic [ref=e1558]:
+                  - text: "3.9"
+                  - img [ref=e1559]
+                - generic [ref=e1560]:
+                  - text: 14,459 Ratings
+                  - generic [ref=e1561]: "&660 Reviews"
+              - generic [ref=e1563]:
+                - generic [ref=e1564]: ₹134
+                - generic [ref=e1565]: 86% off
+            - list [ref=e1566]:
+              - listitem [ref=e1567]: Fabric:Cotton Blend
+              - listitem [ref=e1568]: SlimFit Round NeckT-shirt
+              - listitem [ref=e1569]: Pattern:Colorblock
+        - generic [ref=e1570]:
+          - generic [ref=e1571]: Most Helpful Review
+          - generic [ref=e1573]:
+            - generic [ref=e1574]:
+              - generic [ref=e1575]:
+                - text: "5"
+                - img [ref=e1576]
+              - paragraph [ref=e1577]: Must buy!
+            - generic [ref=e1581]: Very nice tshirts I liked 😊😊😊😍😍😍 thank you flip kart
+            - generic [ref=e1583]:
+              - paragraph [ref=e1584]: Surjeet Singh
+              - img [ref=e1585]
+              - paragraph [ref=e1589]: Certified Buyer
+              - paragraph [ref=e1590]: Mar, 2023
+        - generic [ref=e1591]:
+          - generic [ref=e1592]: Recent Review
+          - generic [ref=e1594]:
+            - generic [ref=e1595]:
+              - generic [ref=e1596]:
+                - text: "5"
+                - img [ref=e1597]
+              - paragraph [ref=e1598]: Worth every penny
+            - generic [ref=e1602]:
+              - text: Nice cotton t-shirt 👌
+              - text: Very nice quality 👌
+            - generic [ref=e1604]:
+              - paragraph [ref=e1605]: Mohammed Shakeer
+              - img [ref=e1606]
+              - paragraph [ref=e1610]: Certified Buyer
+              - paragraph [ref=e1611]: 10 months ago
+  - contentinfo [ref=e1612]:
+    - generic [ref=e1614]:
+      - generic [ref=e1615]:
+        - generic [ref=e1616]:
+          - generic [ref=e1617]: ABOUT
+          - link "Contact Us" [ref=e1618] [cursor=pointer]:
+            - /url: /helpcentre?otracker=footer_navlinks
+          - link "About Us" [ref=e1619] [cursor=pointer]:
+            - /url: https://corporate.flipkart.net/corporate-home
+          - link "Careers" [ref=e1620] [cursor=pointer]:
+            - /url: https://www.flipkartcareers.com/?otracker=footer_navlinks
+          - link "Flipkart Stories" [ref=e1621] [cursor=pointer]:
+            - /url: http://stories.flipkart.com/?otracker=footer_navlinks
+          - link "Press" [ref=e1622] [cursor=pointer]:
+            - /url: http://stories.flipkart.com/category/top-stories/news/
+          - link "Corporate Information" [ref=e1623] [cursor=pointer]:
+            - /url: /corporate-information
+        - generic [ref=e1624]:
+          - generic [ref=e1625]: GROUP COMPANIES
+          - link "Myntra" [ref=e1626] [cursor=pointer]:
+            - /url: https://www.myntra.com/
+          - link "Cleartrip" [ref=e1627] [cursor=pointer]:
+            - /url: https://www.cleartrip.com/
+          - link "Shopsy" [ref=e1628] [cursor=pointer]:
+            - /url: https://www.shopsy.in/
+        - generic [ref=e1629]:
+          - generic [ref=e1630]: HELP
+          - link "Payments" [ref=e1631] [cursor=pointer]:
+            - /url: /pages/payments
+          - link "Shipping" [ref=e1632] [cursor=pointer]:
+            - /url: /pages/shipping
+          - link "Cancellation & Returns" [ref=e1633] [cursor=pointer]:
+            - /url: /helpcentre?catalog=55c9c6edb000002e002c1701&view=CATALOG
+          - link "FAQ" [ref=e1634] [cursor=pointer]:
+            - /url: /helpcentre?catalog=55c9c8e2b0000023002c1702&view=CATALOG
+        - generic [ref=e1635]:
+          - generic [ref=e1636]: CONSUMER POLICY
+          - link "Cancellation & Returns" [ref=e1637] [cursor=pointer]:
+            - /url: /pages/returnpolicy?otracker=footer_navlinks
+          - link "Terms Of Use" [ref=e1638] [cursor=pointer]:
+            - /url: /pages/terms?otracker=footer_navlinks
+          - link "Security" [ref=e1639] [cursor=pointer]:
+            - /url: /pages/paymentsecurity?otracker=footer_navlinks
+          - link "Privacy" [ref=e1640] [cursor=pointer]:
+            - /url: /pages/privacypolicy?otracker=footer_navlinks
+          - link "Sitemap" [ref=e1641] [cursor=pointer]:
+            - /url: /sitemap?otracker=footer_navlinks
+          - link "Grievance Redressal" [ref=e1642] [cursor=pointer]:
+            - /url: /pages/grievance-redressal-mechanism?otracker=footer_navlinks
+          - link "EPR Compliance" [ref=e1643] [cursor=pointer]:
+            - /url: /pages/ewaste-compliance-tnc?otracker=footer_navlinks
+          - link "FSSAI Food Safety Connect App" [ref=e1644] [cursor=pointer]:
+            - /url: https://fssai.gov.in/cms/food-safety-connect.php
+        - generic [ref=e1646]:
+          - generic [ref=e1647]: "Mail Us:"
+          - generic [ref=e1650]:
+            - paragraph [ref=e1651]: Flipkart Internet Private Limited,
+            - paragraph [ref=e1652]: Buildings Alyssa, Begonia &
+            - paragraph [ref=e1653]: Clove Embassy Tech Village,
+            - paragraph [ref=e1654]: Outer Ring Road, Devarabeesanahalli Village,
+            - paragraph [ref=e1655]: Bengaluru, 560103,
+            - paragraph [ref=e1656]: Karnataka, India
+          - generic [ref=e1657]: Social
+          - generic [ref=e1658]:
+            - link [ref=e1660] [cursor=pointer]:
+              - /url: https://www.facebook.com/flipkart
+              - img [ref=e1661]
+            - link [ref=e1663] [cursor=pointer]:
+              - /url: https://www.twitter.com/flipkart
+              - img [ref=e1664]
+            - link [ref=e1666] [cursor=pointer]:
+              - /url: https://www.youtube.com/flipkart
+              - img [ref=e1667]
+            - link [ref=e1669] [cursor=pointer]:
+              - /url: https://www.instagram.com/flipkart
+              - img [ref=e1670]
+        - generic [ref=e1672]:
+          - generic [ref=e1673]: "Registered Office Address:"
+          - generic [ref=e1676]:
+            - paragraph [ref=e1677]: Flipkart Internet Private Limited,
+            - paragraph [ref=e1678]: Buildings Alyssa, Begonia &
+            - paragraph [ref=e1679]: Clove Embassy Tech Village,
+            - paragraph [ref=e1680]: Outer Ring Road, Devarabeesanahalli Village,
+            - paragraph [ref=e1681]: Bengaluru, 560103,
+            - paragraph [ref=e1682]: Karnataka, India
+            - paragraph [ref=e1683]: "CIN : U51109KA2012PTC066107"
+            - paragraph [ref=e1684]:
+              - text: "Telephone:"
+              - link "044-45614700" [ref=e1685] [cursor=pointer]:
+                - /url: tel:044-45614700
+              - text: /
+              - link "044-67415800" [ref=e1686] [cursor=pointer]:
+                - /url: tel:044-67415800
+      - generic [ref=e1688]:
+        - generic [ref=e1689]:
+          - img [ref=e1690]
+          - link "Become a Seller" [ref=e1691] [cursor=pointer]:
+            - /url: https://seller.flipkart.com/?utm_source=fkwebsite&utm_medium=websitedirect
+        - generic [ref=e1692]:
+          - img [ref=e1693]
+          - text: Advertise
+        - generic [ref=e1694]:
+          - img [ref=e1695]
+          - link "Gift Cards" [ref=e1696] [cursor=pointer]:
+            - /url: /the-gift-card-store?otracker=footer_navlinks
+        - generic [ref=e1697]:
+          - img [ref=e1698]
+          - link "Help Center" [ref=e1699] [cursor=pointer]:
+            - /url: /helpcentre?otracker=footer_navlinks
+        - generic [ref=e1700]: © 2007-2026 Flipkart.com
+        - img [ref=e1701]

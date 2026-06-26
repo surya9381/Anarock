@@ -1,0 +1,35 @@
+
+Running 1 test using 1 worker
+
+  ✘  1 tc_001.spec.ts:3:5 › test (30.4s)
+
+
+  1) tc_001.spec.ts:3:5 › test ─────────────────────────────────────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.check: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for getByRole('checkbox', { name: 'Is Urgent?' })
+        - locator resolved to <input value="true" id="is_urgent" type="checkbox" name="is_urgent"/>
+      - attempting click action
+        - waiting for element to be visible, enabled and stable
+        - element is visible, enabled and stable
+        - scrolling into view if needed
+        - done scrolling
+        - performing click action
+
+
+      22 |   await page.getByRole('link', { name: 'Log a new Service Request' }).click();
+      23 |   await page.getByLabel('Category').selectOption('2717');
+    > 24 |   await page.getByRole('checkbox', { name: 'Is Urgent?' }).check();
+         |                                                            ^
+      25 |   await page.getByRole('textbox').click();
+      26 |   await page.getByRole('textbox').fill('abc');
+      27 |   await page.getByLabel('Serviced by Staff:').selectOption('208196');
+        at C:\Anarock\tests\tc_001.spec.ts:24:60
+
+    Error Context: ..\test-results\tc_001-test\error-context.md
+
+  1 failed
+    tc_001.spec.ts:3:5 › test ──────────────────────────────────────────────────────────────────────

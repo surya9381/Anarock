@@ -1,0 +1,3 @@
+[    4744ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ https://www.flikart.com/favicon.ico:0
+[    5766ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:0
+[   13931ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ https://www.flikart.com/favicon.ico:0
