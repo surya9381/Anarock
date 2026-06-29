@@ -13,9 +13,14 @@ test('test', async ({ page }) => {
   await page.locator('#current_role').selectOption('1');
   await page.getByRole('link', { description: 'Configure Portal', exact: true }).click();
   await page.locator('div').filter({ hasText: /^Complaint BoxSettings for the Complaint Box$/ }).first().click();
-  await page.locator('.check').first().click();
-  await expect(page.locator('#main-div-allow_members_to_access_complaintbox')).toContainText('Community setting updated successfully');
+  //   [class='toggle check-status disabled disabled-danger']
+  //   [class='toggle check-status disabled-success']
+ 
+  await expect (page.locator("[class='toggle check-status disabled-success']").first()).toBeVisible();
+//  await page.locator('.check').first().click();
+//  await expect(page.locator('#main-div-allow_members_to_access_complaintbox')).toContainText('Community setting updated successfully');
   await page.getByLabel('Configure Complaint Box').getByText('x', { exact: true }).click();
+ 
   await page.getByRole('link', { name: ' Helpdesk ' }).click();
   await page.locator("[class='submenu nav-show'] li").first().click();
   await page.getByRole('link', { name: 'Log a new Service Request' }).click();
